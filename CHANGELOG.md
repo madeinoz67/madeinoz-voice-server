@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Run the worktree's Codanna setup and gate on checkout type  ([e16788c](e16788ceff0c19f41f80f0109627d2d92e9b778b))
 
+- Seed the Codanna index in Orca worktree setup  ([c8e3c98](c8e3c982d335cb5a2dcb3d3a73103b2461c83207))
+
 
 ### Features
 
