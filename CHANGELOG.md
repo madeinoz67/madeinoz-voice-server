@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Seed the Codanna index in Orca worktree setup  ([c8e3c98](c8e3c982d335cb5a2dcb3d3a73103b2461c83207))
 
+- Sweep orphaned Codanna servers and harden archive  ([457da54](457da5436ae8fb574dd36b982de7be2eefbb5e36))
+
 
 ### Features
 
